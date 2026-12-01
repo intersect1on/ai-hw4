@@ -1,0 +1,35 @@
+# Local course materials and experiment output
+/data/
+/description/
+/models/
+/adapters/
+/checkpoints/
+/outputs/
+/runs/
+/submissions/
+wandb/
+.cache/
+kaggle.json
+*.log
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# Python, notebooks and machine-specific settings
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.env
+.env.*
+!.env.example
+.DS_Store
+._*
+.idea/
+.vscode/
